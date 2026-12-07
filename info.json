@@ -10,6 +10,6 @@
     "base >= 2.1",
     "(?) factoryplanner"
   ],
-  "description": "Tracks stuff",
+  "description": "Tracks stuff. A lightweight, multiplayer-friendly scoreboard. It tracks factory-wide stats and shows them in a compact bar at the top of the screen.",
   "factorio_version": "2.1"
 }
