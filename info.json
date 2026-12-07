@@ -1,14 +1,15 @@
 {
-  "name": "factorio-mod-template",
+  "name": "scoreboard",
   "version": "0.1.0",
-  "title": "Factorio Mod Template",
+  "title": "Scoreboard",
   "author": "RedRafe",
-  "source": "https://github.com/RedRafe/factorio-mod-template",
-  "homepage": "https://mods.factorio.com/mod/factorio-mod-template",
+  "source": "https://github.com/RedRafe/scoreboard",
+  "homepage": "https://mods.factorio.com/mod/scoreboard",
   "contact": "Discord: @redrafe",
   "dependencies": [
-    "base >= 2.1"
+    "base >= 2.1",
+    "(?) factoryplanner"
   ],
-  "description": "A ready-to-use template for Factorio mods",
+  "description": "Tracks stuff",
   "factorio_version": "2.1"
 }
